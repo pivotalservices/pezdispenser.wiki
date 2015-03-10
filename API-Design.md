@@ -11,8 +11,8 @@
 # Definitions<a id="sec-2" name="sec-2"></a>
 
 -   **kit:** physical or virtual component to be registered in pez
--   **type:** ****(vague)**** a piece, or group, of `kit` that can be leased
--   **item:** ****(vague)**** a specific instance of a type
+-   **type:** *(vague)* a piece, or group, of `kit` that can be leased
+-   **item:** *(vague)* a specific instance of a type
 -   **lease:** finite contract binding a `user` to an `item` of a given `type`
 
 # Expected Role Actions<a id="sec-3" name="sec-3"></a>
